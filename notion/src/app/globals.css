@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* The page is light by default. Sections that need a dark look
+   (like the hero) set their own background — we no longer let the
+   OS dark-mode setting flip the whole site to black. */
+body {
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
